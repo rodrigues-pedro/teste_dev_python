@@ -1,5 +1,5 @@
 {
-    "data": "/get_dados_view/4274/",
+    "data": "/get_dados_view/1299/",
     "default_filter": [],
     "em_homologacao": false,
     "ficha": {
@@ -9,17 +9,123 @@
                 "Vigilância"
             ]
         ],
-        "complemento": "<ul>\r\n<li>\r\n<p lang=\"en-US\" style=\"line-height: 100%; orphans: 0; widows: 0; margin-bottom: 0cm;\" align=\"left\"><span style=\"font-family: Times New Roman, serif;\"><span style=\"font-size: medium;\"><span lang=\"pt-BR\">&Eacute; utilizado para monitorar e avaliar a incid&ecirc;ncia de casos de intoxica&ccedil;&atilde;o ex&oacute;gena por medicamentos, que representam um problema de sa&uacute;de p&uacute;blica.</span></span></span></p>\r\n</li>\r\n</ul>",
+        "complemento": "",
         "data_especial": [],
         "dicas_gestor": "",
-        "fonte": "<ul>\r\n<li>\r\n<p lang=\"en-US\" style=\"line-height: 100%; orphans: 0; widows: 0; margin-bottom: 0cm;\" align=\"left\"><span style=\"font-family: Times New Roman, serif;\"><span style=\"font-size: medium;\"><span lang=\"pt-BR\">DATATOX &ndash; Sistema Brasileiro de Dados de Intoxica&ccedil;&atilde;o dos Centros de Informa&ccedil;&atilde;o e Assist&ecirc;ncia Toxicol&oacute;gica.</span></span></span></p>\r\n</li>\r\n</ul>",
-        "formula_ficha": "<p lang=\"en-US\" style=\"line-height: 100%; orphans: 0; widows: 0; margin-bottom: 0cm;\" align=\"left\"><span style=\"font-family: Times New Roman, serif;\"><span style=\"font-size: medium;\"><span lang=\"pt-BR\">&sum; N&uacute;mero total de </span></span></span><span style=\"color: #242424;\"><span style=\"font-family: Times New Roman, serif;\"><span style=\"font-size: medium;\"><span lang=\"pt-BR\"><span style=\"background: #ffffff;\">intoxica&ccedil;&otilde;es ex&oacute;genas por medicamentos </span></span></span></span></span><span style=\"font-family: Times New Roman, serif;\"><span style=\"font-size: medium;\"><span lang=\"pt-BR\">em uma popula&ccedil;&atilde;o espec&iacute;fica</span></span></span></p>",
-        "limitacoes": "<ul>\r\n<li>\r\n<p lang=\"en-US\" style=\"line-height: 100%; orphans: 0; widows: 0; margin-bottom: 0cm;\" align=\"left\"><span style=\"font-family: Times New Roman, serif;\"><span style=\"font-size: medium;\"><span lang=\"pt-BR\">Subnotifica&ccedil;&atilde;o dos casos de </span></span></span><span style=\"color: #242424;\"><span style=\"font-family: Times New Roman, serif;\"><span style=\"font-size: medium;\"><span lang=\"pt-BR\"><span style=\"background: #ffffff;\">intoxica&ccedil;&otilde;es ex&oacute;genas por medicamentos.</span></span></span></span></span></p>\r\n</li>\r\n</ul>",
-        "referencias": "<ul>\r\n<li>Ag&ecirc;ncia Nacional de Vigil&acirc;ncia Sanit&aacute;ria (Anvisa). P&aacute;gina principal. <a href=\"https://www.gov.br/anvisa/pt-br\" target=\"_blank\" rel=\"noopener\">https://www.gov.br/anvisa/pt-br</a>. Acesso em 06 de fevereiro de 2025.</li>\r\n</ul>",
-        "resumo": "<p><span style=\"font-family: Times New Roman, serif;\"><span style=\"font-size: medium;\"><span lang=\"pt-BR\">Trata-se do n&uacute;mero absoluto de casos notificados por intoxica&ccedil;&atilde;o ex&oacute;gena pelos diversos tipos de medicamentos em determinado espa&ccedil;o geogr&aacute;fico, no per&iacute;odo considerado.</span></span></span></p>",
-        "usos": "<ul>\r\n<li>\r\n<p lang=\"en-US\" style=\"line-height: 100%; orphans: 0; widows: 0; margin-bottom: 0cm;\" align=\"left\"><span style=\"color: #000000;\"><span style=\"font-family: Times New Roman, serif;\"><span style=\"font-size: medium;\"><span style=\"background: #ffffff;\">Monitorar as a&ccedil;&otilde;es de vigil&acirc;ncia, preven&ccedil;&atilde;o e assist&ecirc;ncia a sa&uacute;de da popula&ccedil;&atilde;o nas intoxica&ccedil;&otilde;es ex&oacute;genas por medicamento;</span></span></span></span></p>\r\n</li>\r\n<li>\r\n<p lang=\"en-US\" style=\"line-height: 100%; orphans: 0; widows: 0; margin-bottom: 0cm;\" align=\"left\"><span style=\"color: #000000;\"><span style=\"background: #ffffff;\"><span style=\"font-family: Times New Roman, serif;\"><span style=\"font-size: medium;\">Promover a organiza&ccedil;&atilde;o de pol&iacute;ticas de cria&ccedil;&atilde;o de alternativas de preven&ccedil;&atilde;o deste problema de sa&uacute;de p&uacute;blica mundial;</span></span></span></span></p>\r\n</li>\r\n<li>\r\n<p lang=\"en-US\" style=\"line-height: 100%; orphans: 0; widows: 0; margin-bottom: 0cm;\" align=\"left\"><span style=\"font-variant: normal;\"><span style=\"color: #000000;\"><span style=\"font-family: Times New Roman, serif;\"><span style=\"font-size: medium;\"><span style=\"letter-spacing: normal;\"><span style=\"background: #ffffff;\">I</span></span></span></span></span></span><span style=\"font-variant: normal;\"><span style=\"color: #000000;\"><span style=\"font-family: Times New Roman, serif;\"><span style=\"font-size: medium;\"><span style=\"letter-spacing: normal;\"><span style=\"font-style: normal;\"><span style=\"font-weight: normal;\"><span style=\"background: #ffffff;\">mplementar a&ccedil;&otilde;es em sa&uacute;de e produzir Pol&iacute;ticas P&uacute;blicas voltadas a redu&ccedil;&atilde;o da morbimortalidade da popula&ccedil;&atilde;o ocasionadas por intoxica&ccedil;&atilde;o medicamentosa.</span></span></span></span></span></span></span></span><span style=\"color: #000000;\"><span style=\"font-family: Times New Roman, serif;\"><span style=\"font-size: medium;\"><span style=\"background: #ffffff;\"> </span></span></span></span></p>\r\n</li>\r\n</ul>"
+        "fonte": "",
+        "formula_ficha": "",
+        "limitacoes": "",
+        "referencias": "",
+        "resumo": "",
+        "usos": ""
     },
     "filtros": [
+        {
+            "descricao": "Filtro de Localidade, ou seja se refere à entidades geográficas, especificamente às Macrorregiões do estado de Goiás.",
+            "id_filtro": 3,
+            "nome_filtro": "Macrorregião",
+            "options": [
+                {
+                    "id_option": 1,
+                    "nome_option": "Centro Norte"
+                },
+                {
+                    "id_option": 4,
+                    "nome_option": "Centro Oeste"
+                },
+                {
+                    "id_option": 5,
+                    "nome_option": "Centro Sudeste"
+                },
+                {
+                    "id_option": 3,
+                    "nome_option": "Nordeste"
+                },
+                {
+                    "id_option": 2,
+                    "nome_option": "Sudoeste"
+                }
+            ]
+        },
+        {
+            "descricao": "Filtro de Localidade, ou seja se refere à entidades geográficas, especificamente às Regiões de Saúde do estado de Goiás.",
+            "id_filtro": 2,
+            "nome_filtro": "Região de Saúde",
+            "options": [
+                {
+                    "id_option": 1,
+                    "nome_option": "Central"
+                },
+                {
+                    "id_option": 3,
+                    "nome_option": "Centro Sul"
+                },
+                {
+                    "id_option": 7,
+                    "nome_option": "Entorno Norte"
+                },
+                {
+                    "id_option": 6,
+                    "nome_option": "Entorno Sul"
+                },
+                {
+                    "id_option": 12,
+                    "nome_option": "Estrada de Ferro"
+                },
+                {
+                    "id_option": 9,
+                    "nome_option": "Nordeste I"
+                },
+                {
+                    "id_option": 10,
+                    "nome_option": "Nordeste II"
+                },
+                {
+                    "id_option": 15,
+                    "nome_option": "Norte"
+                },
+                {
+                    "id_option": 18,
+                    "nome_option": "Oeste I"
+                },
+                {
+                    "id_option": 16,
+                    "nome_option": "Oeste II"
+                },
+                {
+                    "id_option": 5,
+                    "nome_option": "Pireneus"
+                },
+                {
+                    "id_option": 11,
+                    "nome_option": "Rio Vermelho"
+                },
+                {
+                    "id_option": 14,
+                    "nome_option": "São Patrício I"
+                },
+                {
+                    "id_option": 13,
+                    "nome_option": "São Patrício II"
+                },
+                {
+                    "id_option": 4,
+                    "nome_option": "Serra da Mesa"
+                },
+                {
+                    "id_option": 2,
+                    "nome_option": "Sudoeste I"
+                },
+                {
+                    "id_option": 8,
+                    "nome_option": "Sudoeste II"
+                },
+                {
+                    "id_option": 17,
+                    "nome_option": "Sul"
+                }
+            ]
+        },
         {
             "descricao": "Filtro de Localidade, ou seja se refere à entidades geográficas, especificamente aos municípios do estado de Goiás.",
             "id_filtro": 1,
@@ -68,6 +174,14 @@
                 {
                     "id_option": 520060,
                     "nome_option": "Alto Paraíso de Goiás"
+                },
+                {
+                    "id_option": 520080,
+                    "nome_option": "Alvorada do Norte"
+                },
+                {
+                    "id_option": 520082,
+                    "nome_option": "Amaralina"
                 },
                 {
                     "id_option": 520085,
@@ -172,6 +286,10 @@
                 {
                     "id_option": 520390,
                     "nome_option": "Buriti Alegre"
+                },
+                {
+                    "id_option": 520393,
+                    "nome_option": "Buriti de Goiás"
                 },
                 {
                     "id_option": 520400,
@@ -298,6 +416,10 @@
                     "nome_option": "Cristianópolis"
                 },
                 {
+                    "id_option": 520640,
+                    "nome_option": "Crixás"
+                },
+                {
                     "id_option": 520650,
                     "nome_option": "Cromínia"
                 },
@@ -306,20 +428,12 @@
                     "nome_option": "Cumari"
                 },
                 {
-                    "id_option": 520670,
-                    "nome_option": "Damianópolis"
-                },
-                {
                     "id_option": 520680,
                     "nome_option": "Damolândia"
                 },
                 {
                     "id_option": 520690,
                     "nome_option": "Davinópolis"
-                },
-                {
-                    "id_option": 520710,
-                    "nome_option": "Diorama"
                 },
                 {
                     "id_option": 520830,
@@ -406,12 +520,8 @@
                     "nome_option": "Guapó"
                 },
                 {
-                    "id_option": 520940,
-                    "nome_option": "Guarani de Goiás"
-                },
-                {
-                    "id_option": 520945,
-                    "nome_option": "Guarinos"
+                    "id_option": 520929,
+                    "nome_option": "Guaraíta"
                 },
                 {
                     "id_option": 520960,
@@ -470,6 +580,10 @@
                     "nome_option": "Itaguaru"
                 },
                 {
+                    "id_option": 521080,
+                    "nome_option": "Itajá"
+                },
+                {
                     "id_option": 521090,
                     "nome_option": "Itapaci"
                 },
@@ -510,12 +624,24 @@
                     "nome_option": "Jataí"
                 },
                 {
+                    "id_option": 521200,
+                    "nome_option": "Jaupaci"
+                },
+                {
+                    "id_option": 521205,
+                    "nome_option": "Jesúpolis"
+                },
+                {
                     "id_option": 521210,
                     "nome_option": "Joviânia"
                 },
                 {
                     "id_option": 521220,
                     "nome_option": "Jussara"
+                },
+                {
+                    "id_option": 521225,
+                    "nome_option": "Lagoa Santa"
                 },
                 {
                     "id_option": 521230,
@@ -574,6 +700,10 @@
                     "nome_option": "Montividiu"
                 },
                 {
+                    "id_option": 521377,
+                    "nome_option": "Montividiu do Norte"
+                },
+                {
                     "id_option": 521380,
                     "nome_option": "Morrinhos"
                 },
@@ -588,6 +718,10 @@
                 {
                     "id_option": 521405,
                     "nome_option": "Mundo Novo"
+                },
+                {
+                    "id_option": 521410,
+                    "nome_option": "Mutunópolis"
                 },
                 {
                     "id_option": 521440,
@@ -606,16 +740,20 @@
                     "nome_option": "Nova América"
                 },
                 {
-                    "id_option": 521480,
-                    "nome_option": "Nova Aurora"
-                },
-                {
                     "id_option": 521483,
                     "nome_option": "Nova Crixás"
                 },
                 {
                     "id_option": 521486,
                     "nome_option": "Nova Glória"
+                },
+                {
+                    "id_option": 521487,
+                    "nome_option": "Nova Iguaçu de Goiás"
+                },
+                {
+                    "id_option": 521490,
+                    "nome_option": "Nova Roma"
                 },
                 {
                     "id_option": 521500,
@@ -656,6 +794,14 @@
                 {
                     "id_option": 521570,
                     "nome_option": "Palmeiras de Goiás"
+                },
+                {
+                    "id_option": 521580,
+                    "nome_option": "Palmelo"
+                },
+                {
+                    "id_option": 521590,
+                    "nome_option": "Palminópolis"
                 },
                 {
                     "id_option": 521600,
@@ -750,8 +896,20 @@
                     "nome_option": "Rubiataba"
                 },
                 {
+                    "id_option": 521900,
+                    "nome_option": "Sanclerlândia"
+                },
+                {
                     "id_option": 521910,
                     "nome_option": "Santa Bárbara de Goiás"
+                },
+                {
+                    "id_option": 521920,
+                    "nome_option": "Santa Cruz de Goiás"
+                },
+                {
+                    "id_option": 521925,
+                    "nome_option": "Santa Fé de Goiás"
                 },
                 {
                     "id_option": 521930,
@@ -770,12 +928,12 @@
                     "nome_option": "Santa Rita do Novo Destino"
                 },
                 {
-                    "id_option": 521950,
-                    "nome_option": "Santa Rosa de Goiás"
-                },
-                {
                     "id_option": 521960,
                     "nome_option": "Santa Tereza de Goiás"
+                },
+                {
+                    "id_option": 521970,
+                    "nome_option": "Santa Terezinha de Goiás"
                 },
                 {
                     "id_option": 521971,
@@ -788,6 +946,10 @@
                 {
                     "id_option": 521975,
                     "nome_option": "Santo Antônio do Descoberto"
+                },
+                {
+                    "id_option": 521980,
+                    "nome_option": "São Domingos"
                 },
                 {
                     "id_option": 521990,
@@ -842,10 +1004,6 @@
                     "nome_option": "Simolândia"
                 },
                 {
-                    "id_option": 522070,
-                    "nome_option": "Sítio d'Abadia"
-                },
-                {
                     "id_option": 522100,
                     "nome_option": "Taquaral de Goiás"
                 },
@@ -866,12 +1024,16 @@
                     "nome_option": "Trindade"
                 },
                 {
-                    "id_option": 522145,
-                    "nome_option": "Trombas"
+                    "id_option": 522150,
+                    "nome_option": "Turvânia"
                 },
                 {
                     "id_option": 522155,
                     "nome_option": "Turvelândia"
+                },
+                {
+                    "id_option": 522157,
+                    "nome_option": "Uirapuru"
                 },
                 {
                     "id_option": 522160,
@@ -912,135 +1074,50 @@
             ]
         },
         {
-            "descricao": "Filtro de Localidade, ou seja se refere à entidades geográficas, especificamente às Regiões de Saúde do estado de Goiás.",
-            "id_filtro": 2,
-            "nome_filtro": "Região de Saúde",
-            "options": [
-                {
-                    "id_option": 1,
-                    "nome_option": "Central"
-                },
-                {
-                    "id_option": 3,
-                    "nome_option": "Centro Sul"
-                },
-                {
-                    "id_option": 7,
-                    "nome_option": "Entorno Norte"
-                },
-                {
-                    "id_option": 6,
-                    "nome_option": "Entorno Sul"
-                },
-                {
-                    "id_option": 12,
-                    "nome_option": "Estrada de Ferro"
-                },
-                {
-                    "id_option": 9,
-                    "nome_option": "Nordeste I"
-                },
-                {
-                    "id_option": 10,
-                    "nome_option": "Nordeste II"
-                },
-                {
-                    "id_option": 15,
-                    "nome_option": "Norte"
-                },
-                {
-                    "id_option": 18,
-                    "nome_option": "Oeste I"
-                },
-                {
-                    "id_option": 16,
-                    "nome_option": "Oeste II"
-                },
-                {
-                    "id_option": 5,
-                    "nome_option": "Pireneus"
-                },
-                {
-                    "id_option": 11,
-                    "nome_option": "Rio Vermelho"
-                },
-                {
-                    "id_option": 14,
-                    "nome_option": "São Patrício I"
-                },
-                {
-                    "id_option": 13,
-                    "nome_option": "São Patrício II"
-                },
-                {
-                    "id_option": 4,
-                    "nome_option": "Serra da Mesa"
-                },
-                {
-                    "id_option": 2,
-                    "nome_option": "Sudoeste I"
-                },
-                {
-                    "id_option": 8,
-                    "nome_option": "Sudoeste II"
-                },
-                {
-                    "id_option": 17,
-                    "nome_option": "Sul"
-                }
-            ]
-        },
-        {
-            "descricao": "Filtro de Localidade, ou seja se refere à entidades geográficas, especificamente às Macrorregiões do estado de Goiás.",
-            "id_filtro": 3,
-            "nome_filtro": "Macrorregião",
-            "options": [
-                {
-                    "id_option": 1,
-                    "nome_option": "Centro Norte"
-                },
-                {
-                    "id_option": 4,
-                    "nome_option": "Centro Oeste"
-                },
-                {
-                    "id_option": 5,
-                    "nome_option": "Centro Sudeste"
-                },
-                {
-                    "id_option": 3,
-                    "nome_option": "Nordeste"
-                },
-                {
-                    "id_option": 2,
-                    "nome_option": "Sudoeste"
-                }
-            ]
-        },
-        {
-            "descricao": "Filtro de Negócio, ou seja se refere à entidades da saúde, mais especificamente, detalhando um grupo de pacientes, separa os pacientes de acordo com o genêro.",
-            "id_filtro": 11,
-            "nome_filtro": "Sexo (Masculino, Feminino, Ignorado)",
-            "options": [
-                {
-                    "id_option": 2,
-                    "nome_option": "Feminino"
-                },
-                {
-                    "id_option": 3,
-                    "nome_option": "Ignorado"
-                },
-                {
-                    "id_option": 1,
-                    "nome_option": "Masculino"
-                }
-            ]
-        },
-        {
             "descricao": "Filtro Temporal, ou seja se refere à datas, especificamente aos anos.",
             "id_filtro": 7,
             "nome_filtro": "Ano",
             "options": [
+                {
+                    "id_option": 2010.0,
+                    "nome_option": "2010"
+                },
+                {
+                    "id_option": 2011.0,
+                    "nome_option": "2011"
+                },
+                {
+                    "id_option": 2012.0,
+                    "nome_option": "2012"
+                },
+                {
+                    "id_option": 2013.0,
+                    "nome_option": "2013"
+                },
+                {
+                    "id_option": 2014.0,
+                    "nome_option": "2014"
+                },
+                {
+                    "id_option": 2015.0,
+                    "nome_option": "2015"
+                },
+                {
+                    "id_option": 2016.0,
+                    "nome_option": "2016"
+                },
+                {
+                    "id_option": 2017.0,
+                    "nome_option": "2017"
+                },
+                {
+                    "id_option": 2018.0,
+                    "nome_option": "2018"
+                },
+                {
+                    "id_option": 2019.0,
+                    "nome_option": "2019"
+                },
                 {
                     "id_option": 2020.0,
                     "nome_option": "2020"
@@ -1066,13 +1143,51 @@
                     "nome_option": "2025"
                 }
             ]
+        },
+        {
+            "descricao": "Filtro de Negócio, ou seja se refere à entidades da saúde, mais especificamente, detalhando um grupo de pacientes, separa os pacientes de acordo com o genêro.",
+            "id_filtro": 11,
+            "nome_filtro": "Sexo (Masculino, Feminino, Ignorado)",
+            "options": [
+                {
+                    "id_option": 2,
+                    "nome_option": "Feminino"
+                },
+                {
+                    "id_option": 3,
+                    "nome_option": "Ignorado"
+                },
+                {
+                    "id_option": 1,
+                    "nome_option": "Masculino"
+                }
+            ]
+        },
+        {
+            "descricao": "Filtro de Negócio, ou seja se refere à entidades da saúde, mais especificamente, detalhando um grupo de pacientes, separa os pacientes em Adulto, Criança e Gestante.",
+            "id_filtro": 10,
+            "nome_filtro": "Fase (Criança, Adulto e Gestante)",
+            "options": [
+                {
+                    "id_option": 2,
+                    "nome_option": "ADULTO"
+                },
+                {
+                    "id_option": 1,
+                    "nome_option": "CRIANÇA"
+                },
+                {
+                    "id_option": 3,
+                    "nome_option": "GESTANTE"
+                }
+            ]
         }
     ],
-    "id": 4274,
-    "nome": "Número de Casos de Intoxicação por Medicamentos (↓) - Por Sexo E Ano",
-    "option_echarts": "{\n            \"tooltip\": {\n                \"trigger\": \"axis\",\n                \"showDelay\": 0,\n                \"transitionDuration\": 0.2,\n                \"valueFormatter\": function (value) {\n                    if (value) {return value.toLocaleString(\"pt-BR\");}\n                    else {return \"-\"}\n                } \n            },\n            \"legend\": {\n                \"type\": \"scroll\"\n            },\n            \"xAxis\": {\n                \"type\": \"category\",\n                \"name\": \"\",\n                \"data\": [],\n                \"nameLocation\" : \"center\",\n                \"nameGap\": 25\n            },\n            \"yAxis\": {\n                \"type\": \"value\",\n                \"name\": \"\",\n                \"nameLocation\": \"center\",\n                \"nameGap\": 50,\n                \"nameRotate\": 90\n            },\n            \"series\": []\n        }",
-    "sufixo": " - Por Sexo E Ano",
-    "tipo_viz": "echarts",
-    "update_date": "2025-11-09T00:10:09",
-    "viz": "Gráfico de Barra Empilhado"
+    "id": 1299,
+    "nome": "Número de casos de HIV por Faixa Etária e Ano",
+    "option_echarts": "{\n            \"tooltip\": {\n                \"trigger\": \"axis\",\n                \"showDelay\": 0,\n                \"transitionDuration\": 0.2,\n                \"valueFormatter\": function (value) {\n                    if (value) {return value.toLocaleString(\"pt-BR\");}\n                    else {return \"-\"}\n                }     \n            },\n            \"legend\": {},\n            \"xAxis\": {\n                \"type\": \"category\",\n                \"name\": \"\",\n                \"data\": [],\n                \"nameLocation\" : \"center\",\n                \"nameGap\": 25\n            },\n            \"yAxis\": {\n                \"type\": \"value\",\n                \"name\": \"\",\n                \"nameLocation\": \"center\",\n                \"nameGap\": 50,\n                \"nameRotate\": 90\n            },\n            \"series\": []\n        }",
+    "sufixo": " por Faixa Etária e Ano",
+    "tipo_viz": null,
+    "update_date": "2025-07-22T14:22:42",
+    "viz": "Múltiplas Séries Históricas"
 }
