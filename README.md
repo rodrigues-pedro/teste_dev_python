@@ -9,16 +9,12 @@ Este teste é direcionado para profissionais que desejam atuar como Programador 
 O processo seletivo prevê a contratação de 1 profissional para atuação em projetos de Desenvolvimento Full-Stack na [Secretaria de Estado da Saúde de Goiás](https://www.saude.go.gov.br/).
 
 ### Contextualização
-Na pasta `data` deste repositório há 5 pastas referentes à 5 Indicadores. Dentro de cada pasta, existem os seguintes arquivos:
+Exite atualmente, uma aplicação chamada [Saúde GO 360](https://360.saude.go.gov.br/frontend/). Essa aplicação, construída em Django, busca exibir os diversos indicadores utilizados pela SES-GO em uma plataforma única, interativa e personalizável para cada usuário. Ela funciona consumindo de uma API desenvolvida internamente, que agrega os metadados e dados de tais indicadores.
 
-* `metadata.json`: que traz um conjunto de metadados referentes ao Indicador;
-* `data_example.json`: que traz um exemplo dos dados agregados para plotar o Indicador;
-* `raw_data.csv`: que traz os dados brutos, de maneira que seja possível a aplicação dos filtros.
-
-Além disso, existe a pasta `maps`, que contêm arquivos GeoJSON para o plot de mapas, caso nescessário. 
+Ou seja, existe esse ambiente composto por uma aplicação django que exibe os indicadores retornados por uma API. Esses produtos são de extrema importância para a gestão atual, e é necessário que ele siga evoluindo sendo melhorado.
 
 ## Objetivo
-Planejar e implementar uma arquitetura que permita a consulta dinâmica aos dados presentes nos arquivos de dados disponíveis.A solução deve prover uma interface que exiba os dados e metadados dos indicadores, possibilitando a aplicação de filtros em tempo de execução da página.
+Planejar e implementar uma arquitetura que permita a consulta dinâmica aos dados presentes nos arquivos de dados disponíveis. A solução deve prover uma interface que exiba os dados e metadados dos indicadores, possibilitando a aplicação de filtros em tempo de execução da página.
 
 A arquitetura deverá contar com dois serviços:
 
@@ -26,6 +22,15 @@ A arquitetura deverá contar com dois serviços:
 2. Uma aplicação Django que é um dashboard que mostre os gráficos dos JSONs, inclusive aplicando filtros, usando eCharts.
 
 É necessário que essa aplicação esteja pronta para ser executada, contando com os arquivos para configuração de ambiente execução utilizando Dockers.
+
+### Dados Disponíveis
+Na pasta `data` deste repositório há 5 pastas referentes à 5 Indicadores. Dentro de cada pasta, existem os seguintes arquivos:
+
+* `metadata.json`: que traz um conjunto de metadados referentes ao Indicador;
+* `data_example.json`: que traz um exemplo dos dados agregados para plotar o Indicador;
+* `raw_data.csv`: que traz os dados brutos, de maneira que seja possível a aplicação dos filtros.
+
+Além disso, existe a pasta `maps`, que contêm arquivos GeoJSON para o plot de mapas, caso nescessário. 
 
 ### Restrições Técnicas
 - Todas as ferramentas e tecnologias utilizadas na arquitetura devem ser de código aberto (open source);
