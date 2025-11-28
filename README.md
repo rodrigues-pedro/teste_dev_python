@@ -44,7 +44,7 @@ Além disso, existe a pasta `maps`, que contêm arquivos GeoJSON para o plot de 
 - Além do código, é importante apresentar a documentação da arquitetura (diagramas e texto).
 
 ## Prazo
-O prazo para entrega do teste é de 7 dias corridos a partir da data de envio do mesmo por e-mail.
+O teste deve ser entregue até o dia 10/12/2025.
 
 ## Entrega
 Todos os artefatos produzidos deverão ser organizados em um repositório público no GitHub vinculado à sua conta pessoal.
